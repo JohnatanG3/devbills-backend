@@ -49,6 +49,12 @@ prisma/
 
 ---
 
+## 🔗 Repositório do Frontend
+
+Interface do DevBills: https://github.com/JohnatanG3/devbills-frontend
+
+---
+
 ## ⚙️ Requisitos
 
 - Node.js (versão recomendada: 20.x LTS)
